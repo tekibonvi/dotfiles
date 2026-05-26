@@ -1,0 +1,59 @@
+/* Ventana principal */
+window {
+    margin: 0px;
+    border: 2px solid #33ccff;                  /* Borde cian */
+    border-radius: 12px;
+    background-color: rgba(26, 27, 38, 0.85);   /* Fondo oscuro transparente */
+    font-family: "FiraCode Nerd Font", monospace;
+    font-size: 14px;
+}
+
+/* Caja de búsqueda */
+#input {
+    margin: 10px;
+    border: 1px solid rgba(51, 204, 255, 0.3);
+    border-radius: 6px;
+    padding: 8px;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #c0caf5;
+}
+
+/* Lista de apps */
+#scroll {
+    margin: 5px 10px;
+}
+
+/* Cada aplicación */
+#entry {
+    padding: 8px;
+    border-radius: 6px;
+    color: #a9b1d6;
+}
+
+/* La aplicación seleccionada con las flechas */
+#entry:selected {
+    background-color: rgba(51, 204, 255, 0.15); /* Sombreado cian sutil */
+    color: #33ccff;                             /* Texto cian brillante */
+}
+
+/* Ocultar bordes feos de las imágenes */
+img {
+    padding-right: 12px;
+    background-color: transparent;
+}
+
+#img {
+	border-radius: 4px;
+
+}
+
+#scroll {
+	margin: 5px 10px;
+	max-height: 280px;
+}
+
+#entry {
+	padding: 6px 8px;
+	border-radius:6px;
+	color: #a9b1d6;
+}

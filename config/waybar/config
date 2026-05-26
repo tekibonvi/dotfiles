@@ -1,0 +1,57 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "spacing": 4,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["network", "pulseaudio", "tray"],
+
+    // CONFIGURACIÓN DE LOS ESCRITORIOS (Acá está la magia)
+    "hyprland/workspaces": {
+        "disable-scroll": false,
+        "all-outputs": true,
+        "active-only": false,
+        "on-click": "activate",
+	"persistent-workspaces" : {
+	"*":[1,2,3,4,5,6,7,8,9]},
+        "format": "{icon}",
+        "format-icons": {
+            "active": "",
+            "empty": "",
+            "urgent": "",
+	    "default":""
+        }
+    },
+
+    // Reloj
+    "clock": {
+        "format": "  {:%H:%M  |   %d/%m}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    // Audio
+    "pulseaudio": {
+        "format": "{icon}  {volume}%",
+        "format-muted": "  Muted",
+        "format-icons": {
+            "headphone": "",
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol"
+    },
+
+    // Red/Internet
+    "network": {
+        "format-wifi": "   {essid}",
+        "format-ethernet": "🖧  {ifname}",
+        "format-disconnected": "⚠  Disconnected",
+        "tooltip-format-wifi": "Señal: {signalStrength}%"
+    },
+
+    // Bandeja del sistema (iconos de apps de fondo)
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10
+    }
+}

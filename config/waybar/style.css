@@ -1,0 +1,79 @@
+/* Estilo General de la Barra */
+window#waybar {
+    background-color: rgba(26, 27, 38, 0.85); /* Fondo oscuro semi-transparente */
+    border-bottom: 2px solid rgba(51, 204, 255, 0.2);
+    color: #c0caf5;
+    font-family: "FiraCode Nerd Font", Helvetica, Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* --- ESTILO DE LOS ESCRITORIOS VIRTUALES --- */
+#workspaces {
+    background: rgba(0, 0, 0, 0.2);
+    margin: 4px 8px;
+    padding: 0px 4px;
+    border-radius: 8px;
+}
+
+#workspaces button {
+    padding: 0px 8px;
+    color: #565f89; /* Color apagado para escritorios vacíos */
+    background-color: transparent;
+    border: none;
+    border-radius: 0px;
+}
+
+#workspaces button.active {
+    color: #33ccff; /* Cian brillante para el escritorio donde estás parado */
+    background: rgba(51, 204, 255, 0.1);
+    border-bottom: 2px solid #33ccff;
+}
+
+#workspaces button.urgent {
+    color: #f7768e;
+    background-color: #ebdbb2;
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #c0caf5;
+}
+
+/* Estilo de los módulos de la derecha y centro */
+#clock, #pulseaudio, #network, #tray {
+    padding: 0 12px;
+    margin: 4px 4px;
+    background-color: rgba(52, 59, 88, 0.4);
+    border-radius: 6px;
+}
+#workspaces button {
+    padding: 0px 8px;
+    color: #444b6a; /* Color bien apagado/gris para escritorios totalmente vacíos */
+    background-color: transparent;
+    border: none;
+    border-radius: 0px;
+}
+
+#workspaces button.default {
+    color: #33ccff; /* Blanco/Gris claro para los que tienen cosas abiertas de fondo */
+}
+
+#workspaces button.active {
+    color: #33ccff; /* Cian brillante indiscutible para saber dónde estás parado */
+    background: rgba(51, 204, 255, 0.1);
+    border-bottom: 2px solid #33ccff;
+}
+
+#clock {
+    color: #7aa2f7;
+    font-weight: bold;
+}
+
+#pulseaudio {
+    color: #bb9af7;
+}
+
+#network {
+    color: #7dcfff;
+}
+
